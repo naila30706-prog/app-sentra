@@ -4,3 +4,9 @@ __pycache__/
 *.bak
 ci-report.json
 laporan-test.xml
+.venv/
+htmlcov/
+.coverage
+coverage.xml
+__pycache__/
+.pytest_cache/
